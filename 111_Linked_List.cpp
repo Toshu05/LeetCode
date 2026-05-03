@@ -51,7 +51,7 @@ int main()
     insertAtTail(11,head);
     display(head);
     cout<<endl;
-    deletion(head,5);
+    deletion(head,1);
     display(head);
     return 0;
 }

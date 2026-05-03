@@ -1,4 +1,4 @@
-// to declare a linked list and add elements at
+// to declare a linked list and add elements at tail
 #include<iostream>
 using namespace std;
 class node{
